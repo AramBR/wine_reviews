@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
+# uncompressed raw data (use the .csv.gz)
+data/*.csv
+data/*.json
